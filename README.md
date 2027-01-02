@@ -1,6 +1,6 @@
 # Foundation Mail ✉️
 
-Shared email transport strategy for IQKV microservices. Selects between SMTP (Spring JavaMail) and Resend at runtime via `iqkv.notification.mail.provider`, exposing a single `EmailSender` port so services no longer duplicate send adapters.
+Shared email transport strategy for iQ Key Value microservices. Selects between SMTP (Spring JavaMail) and Resend at runtime via `iqkv.notification.mail.provider`, exposing a single `EmailSender` port so services no longer duplicate send adapters.
 
 ## Quick Links
 

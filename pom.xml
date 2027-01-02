@@ -11,7 +11,7 @@
     <artifactId>foundation-mail</artifactId>
     <version>0.24.0-SNAPSHOT</version>
     <name>Foundation Mail</name>
-    <description>Shared email transport strategy (SMTP via Spring JavaMail or Resend) for IQKV microservices.</description>
+    <description>Shared email transport strategy (SMTP via Spring JavaMail or Resend) for iQ Key Value microservices.</description>
     <url>https://github.com/IQKV/foundation-mail</url>
     <licenses>
         <license>
@@ -21,7 +21,7 @@
         </license>
     </licenses>
     <organization>
-        <name>iQKV Foundation</name>
+        <name>iQ Key Value</name>
         <url>https://www.iqkv.com/</url>
     </organization>
     <developers>
